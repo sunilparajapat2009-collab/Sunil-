@@ -1,0 +1,6 @@
+{
+  "name": "ReelYatra",
+  "description": "Capture Memories, Create Reels, Explore India. India's first travel photography and reel creator booking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
